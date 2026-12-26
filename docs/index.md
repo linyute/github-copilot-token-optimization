@@ -13,8 +13,8 @@
 
 <div class="guide-entry__presentations" markdown="1">
 
-[實務工作者簡報](https://olivomarco.github.io/github-copilot-token-optimization/slides/briefing.html)
-[完整 8 小時工作坊](https://olivomarco.github.io/github-copilot-token-optimization/slides/index.html)
+[實務工作者簡報](https://linyute.github.io/github-copilot-token-optimization/slides/briefing.html)
+[完整 8 小時工作坊](https://linyute.github.io/github-copilot-token-optimization/slides/index.html)
 
 </div>
 
